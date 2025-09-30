@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.RBCH" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#F40F0F</item>
+        <item name="colorPrimaryVariant">#F40F0F</item>
+        <item name="colorOnPrimary">#00000000</item>
+        <!-- Secondary brand color. -->
+        <item name="colorOnSecondary">#00E30000</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
